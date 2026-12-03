@@ -1,11 +1,11 @@
 {
-  "version": "2.36.2",
-  "notes": "Když se předání práce agentům nepovede, Ora to teď smí zkusit znovu a plánovač si při chybějícím plánu jednou řekne sám.",
-  "pub_date": "2026-11-19T10:03:36.444Z",
+  "version": "2.37.0",
+  "notes": "Ora teď nové maily projde první a řekne ti, co se stalo a co s tím. Reklamy a kódy zatím maže jen nanečisto, ostrý režim zapneš ty. Na Domů je jeden seznam Teď a karty zmizí, když mail vyřídíš v poště. Řešit s Orou nic samo neodešle, mail čeká jako příloha. Agentům můžeš zapnout Poznámky, Kalendář, Připomínky nebo Finder a každý má vlastní složku na výsledky.",
+  "pub_date": "2026-12-03T21:57:13.454Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcDBIcHpVTFUzRUhjcEthSmNzZ3Q2RHpBU2Z1TFhNaVRHY1ZVMFcvSUw3NTV2cW1kK0Nld1NwZGRvRDdCVmFJRE1MdGllZzVJSEsxd3RONDc4R0VDZGxqNlRhZUlXYXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDgyNjE2CWZpbGU6T3JhLmFwcC50YXIuZ3oKeXk3c2xVN0s1bmxsR3czdlR2M1dBcmU0SVcvWmxpaXNRcFNONGozZEtCMXJkcGNSMVRvVGFFU1B5SDZmQStKNmVyTzZKcWpIYUJwQVVTUWtmc2hmQlE9PQo=",
-      "url": "https://github.com/svamb1/ora-releases/releases/download/v2.36.2/Ora.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcDBIcHpVTFUzRUJ4Ly9xUmNaM2FQZlRBZnoxNlFLcG9vNXpnNFpZSU5BZHVGZldsc0hUSy9RSGF6Qkpva3RHNjFBUEN1UmNjaGkwRVNMVWFoVHNwYU1Kd05MdmdmZ0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1MDMzCWZpbGU6T3JhLmFwcC50YXIuZ3oKRjY3TjZMTUFLOUgxeFFOL2h4b2g2ZFEzdFU3aUJ2OEV1SW10TGd6Ym9CNC95TjNSdG45T1I4NDZsbTg2OXZJWFZnMEV4WlF3b1JOWExuSVhsK3JwQnc9PQo=",
+      "url": "https://github.com/svamb1/ora-releases/releases/download/v2.37.0/Ora.app.tar.gz"
     }
   }
 }
