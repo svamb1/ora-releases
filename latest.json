@@ -1,11 +1,11 @@
 {
-  "version": "2.37.1",
-  "notes": "Pošta: upozornění na přihlášení, průběh objednávek a změny podmínek zůstanou den k přečtení a pak je Ora sama uklidí do koše. Podezřelou aktivitu na účtu ti ohlásí hned.",
-  "pub_date": "2026-12-25T10:05:10.457Z",
+  "version": "2.37.2",
+  "notes": "Ora se učí i z toho, co na iPhonu uděláš s maily, které telefon roztřídil, když Mac spal.",
+  "pub_date": "2026-12-27T09:54:39.457Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcDBIcHpVTFUzRUF3eHVZdHQ4T1Y5WTFENnpsNEgxaTlaY0JvUWJnSTh6NVhmWUhNRUVZREs1ZDZQM1Z3eXNZQ1NVcUkrcjZ5U2F3T3AwN0JsYmRxMDI1cVFrQTVWTGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkzMTEwCWZpbGU6T3JhLmFwcC50YXIuZ3oKQjY2SjBFMll5ZW51TGErRUk2Q3NIWHNnNHdCNk5PelRIRlVYbENsSi9WTGh4bk9GU0xWZ1ozWVBmNk5ic0tkUlRXMWRuOEQrRTBVUW9SeEdYaUwvQnc9PQo=",
-      "url": "https://github.com/svamb1/ora-releases/releases/download/v2.37.1/Ora.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcDBIcHpVTFUzRUpINldpeWh4c0U5T0NUSXg5aUdhOXJDZHdNcWFiYnN4RCsxRTNTT2dCZXlDSzdVbFVyMGE4dmhHTjJ2WTVmemlBZEtyd1ZsejZvYmZ6bGprNWIzckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY1Mjc5CWZpbGU6T3JhLmFwcC50YXIuZ3oKRWxMYS8vRkNWVjhWaTN4MXBNSVhzNzNNODgrNFErSkxMbS9KMW5JQUJCcmIzdm8vUTNjUDgwbUdYa1RPdmlIaFlFUHZhQVdWdkhkUXdmQ21TcHlWRFE9PQo=",
+      "url": "https://github.com/svamb1/ora-releases/releases/download/v2.37.2/Ora.app.tar.gz"
     }
   }
 }
