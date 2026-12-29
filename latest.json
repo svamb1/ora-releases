@@ -1,11 +1,11 @@
 {
-  "version": "2.37.2",
-  "notes": "Ora se učí i z toho, co na iPhonu uděláš s maily, které telefon roztřídil, když Mac spal.",
-  "pub_date": "2026-12-27T09:54:39.457Z",
+  "version": "2.38.0",
+  "notes": "Nový pomocník Pošťák v sekci Agenti: třídí poštu lokálním modelem přímo na tvém Macu, takže maily kvůli tomu neodcházejí na cloud. Hlídá si teplotu, paměť i baterii a první týden nic nemaže, jen ukazuje, co by uklidil.",
+  "pub_date": "2026-12-29T10:45:06.464Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcDBIcHpVTFUzRUpINldpeWh4c0U5T0NUSXg5aUdhOXJDZHdNcWFiYnN4RCsxRTNTT2dCZXlDSzdVbFVyMGE4dmhHTjJ2WTVmemlBZEtyd1ZsejZvYmZ6bGprNWIzckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY1Mjc5CWZpbGU6T3JhLmFwcC50YXIuZ3oKRWxMYS8vRkNWVjhWaTN4MXBNSVhzNzNNODgrNFErSkxMbS9KMW5JQUJCcmIzdm8vUTNjUDgwbUdYa1RPdmlIaFlFUHZhQVdWdkhkUXdmQ21TcHlWRFE9PQo=",
-      "url": "https://github.com/svamb1/ora-releases/releases/download/v2.37.2/Ora.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcDBIcHpVTFUzRUlOaTZiWkczWVdQNFJVRm1sK21nRUtQajMwSmpHWVp4VzZoSjJudjdoalloeDcwVWg3T2xxZ1FaWDZWcXFYdzk1L2lUSklKSm9qWXZGZjBIakhWRlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQxMTA2CWZpbGU6T3JhLmFwcC50YXIuZ3oKQ3BNTUtiWG1heHhJZnFHcGNqR0dwU0JmUmc1d3VNR0hHV0FRTVhxcjM1R2FrdGo2aG91MEo5M0QrSDZuZUtYZDZIaEkxWWdWczFrSjNwVjlONXo3Q0E9PQo=",
+      "url": "https://github.com/svamb1/ora-releases/releases/download/v2.38.0/Ora.app.tar.gz"
     }
   }
 }
